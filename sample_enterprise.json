@@ -1,0 +1,12 @@
+{
+  "enterprise": {
+    "name": "AgroTech Cameroun SARL",
+    "sector": "Agriculture / Agro-processing",
+    "size": "small",
+    "employees": "35",
+    "location": "Douala, Cameroon",
+    "annual_revenue": "50-500M FCFA",
+    "years_in_business": "8",
+    "current_pain": "No inventory tracking system, all orders managed via WhatsApp and paper notebooks"
+  }
+}
